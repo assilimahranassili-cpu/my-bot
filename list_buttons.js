@@ -1,6 +1,6 @@
 const puppeteer = require('puppeteer');
 
-const TARGET_URL = 'https://your-website.com'; // ضع رابط موقعك
+const TARGET_URL = 'https://www.w3schools.com/howto/howto_css_button_group.asp'; // ضع رابط موقعك
 
 (async () => {
   const browser = await puppeteer.launch({
